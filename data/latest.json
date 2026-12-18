@@ -7,18 +7,18 @@
     "selling_rate": 672.37,
     "cash_buying_rate": 669.02,
     "cash_selling_rate": 672.37,
-    "published_at": "2026-12-18 11:47:02",
-    "fetched_at": "2026-12-18 11:48:44"
+    "published_at": "2026-12-18 11:53:01",
+    "fetched_at": "2026-12-18 11:58:52"
   },
   {
     "bank_name": "ABC",
     "currency": "USD",
     "currency_name": "美元",
-    "buying_rate": 669.284,
-    "selling_rate": 672.1,
-    "cash_buying_rate": 669.284,
-    "cash_selling_rate": 672.1,
-    "published_at": "2026-12-18 11:47:02",
-    "fetched_at": "2026-12-18 11:48:45"
+    "buying_rate": 669.294,
+    "selling_rate": 672.11,
+    "cash_buying_rate": 669.294,
+    "cash_selling_rate": 672.11,
+    "published_at": "2026-12-18 11:53:01",
+    "fetched_at": "2026-12-18 11:58:52"
   }
 ]
