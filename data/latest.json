@@ -3,22 +3,22 @@
     "bank_name": "ICBC",
     "currency": "USD",
     "currency_name": "美元",
-    "buying_rate": 668.95,
-    "selling_rate": 672.3,
-    "cash_buying_rate": 668.95,
-    "cash_selling_rate": 672.3,
-    "published_at": "2026-12-18 14:05:32",
-    "fetched_at": "2026-12-18 14:11:03"
+    "buying_rate": 668.83,
+    "selling_rate": 672.18,
+    "cash_buying_rate": 668.83,
+    "cash_selling_rate": 672.18,
+    "published_at": "2026-12-18 14:17:01",
+    "fetched_at": "2026-12-18 14:21:30"
   },
   {
     "bank_name": "ABC",
     "currency": "USD",
     "currency_name": "美元",
-    "buying_rate": 669.229,
-    "selling_rate": 672.045,
-    "cash_buying_rate": 669.229,
-    "cash_selling_rate": 672.045,
-    "published_at": "2026-12-18 14:05:32",
-    "fetched_at": "2026-12-18 14:11:04"
+    "buying_rate": 669.034,
+    "selling_rate": 671.85,
+    "cash_buying_rate": 669.034,
+    "cash_selling_rate": 671.85,
+    "published_at": "2026-12-18 14:17:01",
+    "fetched_at": "2026-12-18 14:21:30"
   }
 ]
