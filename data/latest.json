@@ -7,8 +7,8 @@
     "selling_rate": 668.36,
     "cash_buying_rate": 665.03,
     "cash_selling_rate": 668.36,
-    "published_at": "2027-01-02 11:05:01",
-    "fetched_at": "2027-01-02 11:06:03"
+    "published_at": "2027-01-02 11:11:10",
+    "fetched_at": "2027-01-02 11:16:06"
   },
   {
     "bank_name": "ABC",
@@ -18,7 +18,7 @@
     "selling_rate": 667.966,
     "cash_buying_rate": 665.167,
     "cash_selling_rate": 667.966,
-    "published_at": "2027-01-02 11:05:01",
-    "fetched_at": "2027-01-02 11:06:06"
+    "published_at": "2027-01-02 11:11:10",
+    "fetched_at": "2027-01-02 11:16:08"
   }
 ]
